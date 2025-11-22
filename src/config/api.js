@@ -2,7 +2,7 @@
 
 // --- KONFIGURASI UTAMA ---
 // URL BACKEND YANG SUDAH HOSTING DI INFINITYFREE
-export const BASE_URL = 'http://api-portal-matematika.infinityfreeapp.com';
+export const BASE_URL = 'https://mathunimed.free.nf';
 
 // URL untuk Gambar/File (agar tidak perlu ketik manual)
 export const ASSETS_URL = BASE_URL;
