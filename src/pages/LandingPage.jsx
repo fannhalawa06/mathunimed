@@ -222,7 +222,7 @@ const Header = ({ scrolled, isMobile, onLoginClick, onJelajahiClick }) => {
               }}
             >
               <Image 
-                src="/FMIPA.png"
+                src="/images/FMIPA.png"
                 alt="Logo UNIMED"
                 width="100%"
                 height="100%"

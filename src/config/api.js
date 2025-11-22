@@ -120,7 +120,7 @@ export const API = {
     CREATE: `${BASE_URL}/pengumuman/create.php`,
     UPDATE: `${BASE_URL}/pengumuman/update.php`,
     DELETE: `${BASE_URL}/pengumuman/delete.php`,
-  },
+},
   RUNNING_TEXT: {
     GET: `${BASE_URL}/master/get_running_text.php`,
     UPDATE: `${BASE_URL}/master/update_running_text.php`,
